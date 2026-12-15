@@ -173,7 +173,6 @@ This is a learning project. Known weaknesses:
 │   └── make_synthetic_data.py synthetic dataset with the real schema (for tests and CI)
 ├── tests/test_pipeline.py     static check + synthetic end-to-end run
 ├── .github/workflows/ci.yml   runs the tests on every push to main and every pull request
-├── docs/interview-notes.md    talking points: pitch, decisions, difficulties, likely questions
 ├── modelos/              trained model and decision threshold
 ├── reports/              metrics.json and figures produced by notebook 05
 ├── html/                 HTML exports of the executed notebooks
